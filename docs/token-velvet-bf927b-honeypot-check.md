@@ -1,11 +1,11 @@
 ---
 title: "Is VELVET a honeypot? On-chain rug check for the Base token"
-description: "Independent on-chain honeypot / rug check for VELVET (Velvet) on Base (0xbf927b841994731c573bdf09ceb0c6b0aa887cdd), measured 2026-11-19: engine verdict HOLD, risk 20/100, $0 pool liquidity. Re-run it yourself in one keyless call."
+description: "Independent on-chain honeypot / rug check for VELVET (Velvet) on Base (0xbf927b841994731c573bdf09ceb0c6b0aa887cdd), measured 2026-11-29: engine verdict HOLD, risk 20/100, $0 pool liquidity. Re-run it yourself in one keyless call."
 ---
 # Is VELVET a honeypot? — on-chain rug check (Base)
 
 **Token:** `0xbf927b841994731c573bdf09ceb0c6b0aa887cdd`
-**Chain:** Base · **Measured:** 2026-11-19 · verdict `HOLD` · risk `20/100`
+**Chain:** Base · **Measured:** 2026-11-29 · verdict `HOLD` · risk `20/100`
 
 Our engine returned **HOLD** for VELVET — at least one measured signal warrants caution before you buy.
 
@@ -50,4 +50,4 @@ traps, **not financial advice**.
 - [Pre-trade safety gate for AI agents](pre-trade-safety-gate-ai-agents.html)
 
 Independent on-chain scan by [Grey Ridge Signals](https://github.com/rezearcher/greyridge-x402-tools).
-Measured on 2026-11-19; re-run the commands above for a current result. Questions: contact@greyridgesignals.ai
+Measured on 2026-11-29; re-run the commands above for a current result. Questions: contact@greyridgesignals.ai
