@@ -2022,7 +2022,7 @@
 "name": "DeepWiki",
 "ready": false,
 "risk_score": 0,
-"scanned": "2026-11-23",
+"scanned": "2026-11-30",
 "slug": "deepwiki",
 "tools": 3,
 "url": "https://mcp.deepwiki.com/mcp",
@@ -2269,7 +2269,7 @@
 "name": "Hugging Face",
 "ready": true,
 "risk_score": 0,
-"scanned": "2026-11-23",
+"scanned": "2026-11-30",
 "slug": "hugging-face",
 "tools": 4,
 "url": "https://hf.co/mcp",
@@ -2659,7 +2659,7 @@
 "name": "Wolfram Alpha",
 "ready": true,
 "risk_score": 0,
-"scanned": "2026-11-23",
+"scanned": "2026-11-30",
 "slug": "wolfram-alpha",
 "tools": 3,
 "url": "https://agenttools.wolfram.com/mcp",
@@ -2679,5 +2679,5 @@
 "verdict": "clear"
 }
 },
-"updated": "2026-11-23"
+"updated": "2026-11-30"
 }
