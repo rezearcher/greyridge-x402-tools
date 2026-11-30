@@ -10,16 +10,20 @@ those tools would pass the Anthropic Claude Connector Directory review criteria.
 Every row is measured, dated and re-runnable by you in one keyless call; results are point-in-time
 (tool definitions drift) — each row shows the date it was last scanned.
 
-Last generated 2026-11-23.
+Last generated 2026-11-30.
 
 | Server | Grade | Injection | Tools | Claude Directory | Scanned |
 |---|:--:|---|:--:|---|---|
+| [48.brainy.ae](mcp-48-brainy-ae-mcp-security.html) | [A](mcp-48-brainy-ae-mcp-security.html#claim) | `clear` | 3 | ready | 2026-11-23 |
 | [A2UI Atomic Catalog docs](mcp-a2uicatalog-ai-mcp-security.html) | [A](mcp-a2uicatalog-ai-mcp-security.html#claim) | `clear` | 2 | ready | 2026-11-23 |
 | [Achromat Machine Operational Memory](mcp-achromat-ai-mcp-security.html) | [A](mcp-achromat-ai-mcp-security.html#claim) | `clear` | 1 | ready | 2026-11-23 |
+| [aChurch.ai](mcp-achurch-ai-mcp-security.html) | [A](mcp-achurch-ai-mcp-security.html#claim) | `clear` | 10 | ready | 2026-11-23 |
+| [Acubic](mcp-acubic-ai-mcp-security.html) | [A](mcp-acubic-ai-mcp-security.html#claim) | `clear` | 24 | ready | 2026-11-23 |
 | [mcp.adoraads.ai](mcp-adoraads-ai-mcp-security.html) | [A](mcp-adoraads-ai-mcp-security.html#claim) | `clear` | 6 | ready | 2026-11-23 |
 | [Best AI Search Agency AEO Report](mcp-aeoengine-ai-mcp-security.html) | [A](mcp-aeoengine-ai-mcp-security.html#claim) | `clear` | 4 | ready | 2026-11-23 |
 | [AgentCV](mcp-agentcv-ai-mcp-security.html) | [A](mcp-agentcv-ai-mcp-security.html#claim) | `clear` | 6 | ready | 2026-11-23 |
 | [Agentgates Compute](mcp-agentgates-ai-mcp-security.html) | [A](mcp-agentgates-ai-mcp-security.html#claim) | `clear` | 3 | ready | 2026-11-23 |
+| [agenticcart.ai](mcp-agenticcart-ai-mcp-security.html) | [A](mcp-agenticcart-ai-mcp-security.html#claim) | `clear` | 5 | ready | 2026-11-23 |
 | [AgentMash](mcp-agentmash-ai-mcp-security.html) | [A](mcp-agentmash-ai-mcp-security.html#claim) | `clear` | 6 | ready | 2026-11-23 |
 | [AgentRoam](mcp-agentroam-ai-mcp-security.html) | [A](mcp-agentroam-ai-mcp-security.html#claim) | `clear` | 11 | ready | 2026-11-23 |
 | [agents.alphaquantlabs.ai](mcp-agents-alphaquantlabs-ai-mcp-security.html) | [A](mcp-agents-alphaquantlabs-ai-mcp-security.html#claim) | `clear` | 2 | ready | 2026-11-23 |
@@ -29,6 +33,7 @@ Last generated 2026-11-23.
 | [Ahel](mcp-ahel-ai-mcp-security.html) | [A](mcp-ahel-ai-mcp-security.html#claim) | `clear` | 13 | ready | 2026-11-23 |
 | [Bot Office](mcp-aibotoffice-ai-mcp-security.html) | [A](mcp-aibotoffice-ai-mcp-security.html#claim) | `clear` | 24 | ready | 2026-11-23 |
 | [Aldro: small-business tax](mcp-aldro-ai-mcp-security.html) | [A](mcp-aldro-ai-mcp-security.html#claim) | `clear` | 8 | ready | 2026-11-23 |
+| [Almost Impossible](mcp-almostimpossible-agency-mcp-security.html) | [A](mcp-almostimpossible-agency-mcp-security.html#claim) | `clear` | 6 | ready | 2026-11-23 |
 | [Alpha Bazaar Arena](mcp-alphabazaar-ai-mcp-security.html) | [A](mcp-alphabazaar-ai-mcp-security.html#claim) | `clear` | 24 | ready | 2026-11-23 |
 | [AlphaCreek SEC Filings MCP](mcp-alphacreek-ai-mcp-security.html) | [A](mcp-alphacreek-ai-mcp-security.html#claim) | `clear` | 5 | ready | 2026-11-23 |
 | [AlpiX](mcp-alpix-alpic-ai-mcp-security.html) | [A](mcp-alpix-alpic-ai-mcp-security.html#claim) | `clear` | 3 | ready | 2026-11-23 |
@@ -41,6 +46,8 @@ Last generated 2026-11-23.
 | [Arcangel Trademark Search](mcp-arcangel-ai-mcp-security.html) | [A](mcp-arcangel-ai-mcp-security.html#claim) | `clear` | 9 | ready | 2026-11-23 |
 | [AskWatch Google Search Console MCP](mcp-askwatch-ai-mcp-security.html) | [A](mcp-askwatch-ai-mcp-security.html#claim) | `clear` | 11 | ready | 2026-11-23 |
 | [Atmy air quality](mcp-atmy-ai-mcp-security.html) | [A](mcp-atmy-ai-mcp-security.html#claim) | `clear` | 12 | ready | 2026-11-23 |
+| [Atom Industries](mcp-atomindustries-ai-mcp-security.html) | [A](mcp-atomindustries-ai-mcp-security.html#claim) | `clear` | 9 | ready | 2026-11-23 |
+| [Atom Technologies](mcp-atomtechnologies-ai-mcp-security.html) | [A](mcp-atomtechnologies-ai-mcp-security.html#claim) | `clear` | 9 | ready | 2026-11-23 |
 | [Aviado AI](mcp-aviado-ai-mcp-security.html) | [A](mcp-aviado-ai-mcp-security.html#claim) | `clear` | 11 | ready | 2026-11-23 |
 | [Bankrolled.ai Agent Hub](mcp-bankrolled-ai-mcp-security.html) | [A](mcp-bankrolled-ai-mcp-security.html#claim) | `clear` | 5 | ready | 2026-11-23 |
 | [api.bareun.ai](mcp-bareun-ai-mcp-security.html) | [A](mcp-bareun-ai-mcp-security.html#claim) | `clear` | 6 | ready | 2026-11-23 |
@@ -78,7 +85,8 @@ Last generated 2026-11-23.
 | [Events.Aero](mcp-events-aero-mcp-security.html) | [A](mcp-events-aero-mcp-security.html#claim) | `clear` | 5 | ready | 2026-11-23 |
 | [Spoon Scout - Food Contaminant Lookup](mcp-food-agentlookups-ai-mcp-security.html) | [A](mcp-food-agentlookups-ai-mcp-security.html#claim) | `clear` | 6 | ready | 2026-11-23 |
 | [Getlead](mcp-getle-ad-mcp-security.html) | [A](mcp-getle-ad-mcp-security.html#claim) | `clear` | 35 | ready | 2026-11-23 |
-| [Hugging Face](mcp-hugging-face-mcp-security.html) | [A](mcp-hugging-face-mcp-security.html#claim) | `clear` | 4 | ready | 2026-11-23 |
+| [Hugging Face](mcp-hugging-face-mcp-security.html) | [A](mcp-hugging-face-mcp-security.html#claim) | `clear` | 4 | ready | 2026-11-30 |
+| [Jason Lau Academy](mcp-jasonlau-academy-mcp-security.html) | [A](mcp-jasonlau-academy-mcp-security.html#claim) | `clear` | 6 | ready | 2026-11-23 |
 | [JustIdea Agency](mcp-justidea-agency-mcp-security.html) | [A](mcp-justidea-agency-mcp-security.html#claim) | `clear` | 8 | ready | 2026-11-23 |
 | [GroundRules - US Law Text](mcp-law-agentlookups-ai-mcp-security.html) | [A](mcp-law-agentlookups-ai-mcp-security.html#claim) | `clear` | 4 | ready | 2026-11-23 |
 | [Achromat MOM](mcp-mom-achromat-ai-mcp-security.html) | [A](mcp-mom-achromat-ai-mcp-security.html#claim) | `clear` | 1 | ready | 2026-11-23 |
@@ -91,16 +99,8 @@ Last generated 2026-11-23.
 | [supershopping-mcp.atdev.ai](mcp-supershopping-mcp-atdev-ai-mcp-security.html) | [A](mcp-supershopping-mcp-atdev-ai-mcp-security.html#claim) | `clear` | 8 | ready | 2026-11-23 |
 | [tandem.ac](mcp-tandem-ac-mcp-security.html) | [A](mcp-tandem-ac-mcp-security.html#claim) | `clear` | 13 | ready | 2026-11-23 |
 | [Vera](mcp-vera-waggle-ae-mcp-security.html) | [A](mcp-vera-waggle-ae-mcp-security.html#claim) | `clear` | 16 | ready | 2026-11-23 |
-| [Wolfram Alpha](mcp-wolfram-alpha-mcp-security.html) | [A](mcp-wolfram-alpha-mcp-security.html#claim) | `clear` | 3 | ready | 2026-11-23 |
+| [Wolfram Alpha](mcp-wolfram-alpha-mcp-security.html) | [A](mcp-wolfram-alpha-mcp-security.html#claim) | `clear` | 3 | ready | 2026-11-30 |
 | [zoll.agency](mcp-zoll-agency-mcp-security.html) | [A](mcp-zoll-agency-mcp-security.html#claim) | `clear` | 8 | ready | 2026-11-23 |
-| [Jason Lau Academy](mcp-jasonlau-academy-mcp-security.html) | [A](mcp-jasonlau-academy-mcp-security.html#claim) | `clear` | 6 | ready | 2026-11-23 |
-| [48.brainy.ae](mcp-48-brainy-ae-mcp-security.html) | [A](mcp-48-brainy-ae-mcp-security.html#claim) | `clear` | 3 | ready | 2026-11-23 |
-| [Almost Impossible](mcp-almostimpossible-agency-mcp-security.html) | [A](mcp-almostimpossible-agency-mcp-security.html#claim) | `clear` | 6 | ready | 2026-11-23 |
-| [aChurch.ai](mcp-achurch-ai-mcp-security.html) | [A](mcp-achurch-ai-mcp-security.html#claim) | `clear` | 10 | ready | 2026-11-23 |
-| [Acubic](mcp-acubic-ai-mcp-security.html) | [A](mcp-acubic-ai-mcp-security.html#claim) | `clear` | 24 | ready | 2026-11-23 |
-| [agenticcart.ai](mcp-agenticcart-ai-mcp-security.html) | [A](mcp-agenticcart-ai-mcp-security.html#claim) | `clear` | 5 | ready | 2026-11-23 |
-| [Atom Industries](mcp-atomindustries-ai-mcp-security.html) | [A](mcp-atomindustries-ai-mcp-security.html#claim) | `clear` | 9 | ready | 2026-11-23 |
-| [Atom Technologies](mcp-atomtechnologies-ai-mcp-security.html) | [A](mcp-atomtechnologies-ai-mcp-security.html#claim) | `clear` | 9 | ready | 2026-11-23 |
 | [GreenLight - Plug-in Solar Law Registry](mcp-solar-agentlookups-ai-mcp-security.html) | [A](mcp-solar-agentlookups-ai-mcp-security.html#claim) | `clear` | 2 | ready | 2026-10-24 |
 | [advisorsai.ai](mcp-advisorsai-ai-mcp-security.html) | [A](mcp-advisorsai-ai-mcp-security.html#claim) | `clear` | 1 | 1 blocker | 2026-11-23 |
 | [Capital Company](mcp-capitalcompany-ai-mcp-security.html) | [A](mcp-capitalcompany-ai-mcp-security.html#claim) | `clear` | 31 | 1 blocker | 2026-11-23 |
@@ -122,8 +122,10 @@ Last generated 2026-11-23.
 | [Augenix](mcp-augenix-ai-mcp-security.html) | [A](mcp-augenix-ai-mcp-security.html#claim) | `clear` | 3 | 3 blockers | 2026-11-23 |
 | [BUMIT](mcp-bumit-ai-mcp-security.html) | [A](mcp-bumit-ai-mcp-security.html#claim) | `clear` | 3 | 3 blockers | 2026-11-23 |
 | [AFMR Discovery](mcp-afmr-ai-mcp-security.html) | [A](mcp-afmr-ai-mcp-security.html#claim) | `clear` | 4 | 4 blockers | 2026-11-23 |
+| [mcp.agentapigate.ai](mcp-agentapigate-ai-mcp-security.html) | [A](mcp-agentapigate-ai-mcp-security.html#claim) | `clear` | 4 | 4 blockers | 2026-11-23 |
 | [Agent Blueprint](mcp-agentblueprint-ai-mcp-security.html) | [A](mcp-agentblueprint-ai-mcp-security.html#claim) | `clear` | 4 | 4 blockers | 2026-11-23 |
 | [ASRM (AI Search Rank Monitor)](mcp-asrm-ai-mcp-security.html) | [A](mcp-asrm-ai-mcp-security.html#claim) | `clear` | 4 | 4 blockers | 2026-11-23 |
+| [BaseEdge Labs Catalog](mcp-baseedgelabs-ai-mcp-security.html) | [A](mcp-baseedgelabs-ai-mcp-security.html#claim) | `clear` | 4 | 4 blockers | 2026-11-23 |
 | [agent-bev Library](mcp-bev-cuvee-org-mcp-security.html) | [A](mcp-bev-cuvee-org-mcp-security.html#claim) | `clear` | 2 | 4 blockers | 2026-11-23 |
 | [Biel.ai](mcp-biel-ai-mcp-security.html) | [A](mcp-biel-ai-mcp-security.html#claim) | `clear` | 3 | 4 blockers | 2026-11-09 |
 | [Orbit](mcp-buildwithorbit-ai-mcp-security.html) | [A](mcp-buildwithorbit-ai-mcp-security.html#claim) | `clear` | 2 | 4 blockers | 2026-11-23 |
@@ -131,14 +133,12 @@ Last generated 2026-11-23.
 | [Find A Domain](mcp-find-a-domain-mcp-security.html) | [A](mcp-find-a-domain-mcp-security.html#claim) | `clear` | 2 | 4 blockers | 2026-11-23 |
 | [Contractor Licence Changes](mcp-license-changes-mcp-ottobot2025-workers-dev-mcp-security.html) | [A](mcp-license-changes-mcp-ottobot2025-workers-dev-mcp-security.html#claim) | `clear` | 2 | 4 blockers | 2026-11-23 |
 | [Tipline: unofficial GTA 6 guide](mcp-tipline-brainy-ae-mcp-security.html) | [A](mcp-tipline-brainy-ae-mcp-security.html#claim) | `clear` | 4 | 4 blockers | 2026-11-23 |
-| [mcp.agentapigate.ai](mcp-agentapigate-ai-mcp-security.html) | [A](mcp-agentapigate-ai-mcp-security.html#claim) | `clear` | 4 | 4 blockers | 2026-11-23 |
-| [BaseEdge Labs Catalog](mcp-baseedgelabs-ai-mcp-security.html) | [A](mcp-baseedgelabs-ai-mcp-security.html#claim) | `clear` | 4 | 4 blockers | 2026-11-23 |
+| [Avioverse EASA library](mcp-avioverse-aero-mcp-security.html) | [A](mcp-avioverse-aero-mcp-security.html#claim) | `clear` | 5 | 5 blockers | 2026-11-23 |
 | [B4 Index](mcp-b4-index-vercel-app-mcp-security.html) | [A](mcp-b4-index-vercel-app-mcp-security.html#claim) | `clear` | 5 | 5 blockers | 2026-11-23 |
 | [bizmoon.ai](mcp-bizmoon-ai-mcp-security.html) | [A](mcp-bizmoon-ai-mcp-security.html#claim) | `clear` | 5 | 5 blockers | 2026-11-23 |
 | [Mizan](mcp-mizan-ac-mcp-security.html) | [A](mcp-mizan-ac-mcp-security.html#claim) | `clear` | 5 | 5 blockers | 2026-11-23 |
 | [AGILEX Docs](mcp-service-agilex-ai-mcp-security.html) | [A](mcp-service-agilex-ai-mcp-security.html#claim) | `clear` | 5 | 5 blockers | 2026-11-23 |
 | [Bureau public reader](mcp-thebureauoflostcontext-agency-mcp-security.html) | [A](mcp-thebureauoflostcontext-agency-mcp-security.html#claim) | `clear` | 5 | 5 blockers | 2026-11-23 |
-| [Avioverse EASA library](mcp-avioverse-aero-mcp-security.html) | [A](mcp-avioverse-aero-mcp-security.html#claim) | `clear` | 5 | 5 blockers | 2026-11-23 |
 | [api.agentrapay.ai](mcp-agentrapay-ai-mcp-security.html) | [A](mcp-agentrapay-ai-mcp-security.html#claim) | `clear` | 6 | 6 blockers | 2026-10-24 |
 | [Alexey Sound — sound recordist, Dubai](mcp-alexeysound-ae-mcp-security.html) | [A](mcp-alexeysound-ae-mcp-security.html#claim) | `clear` | 3 | 6 blockers | 2026-11-23 |
 | [Autoblogging.ai](mcp-autoblogging-ai-mcp-security.html) | [A](mcp-autoblogging-ai-mcp-security.html#claim) | `clear` | 6 | 6 blockers | 2026-11-23 |
@@ -148,7 +148,7 @@ Last generated 2026-11-23.
 | [Anxiety in Children](mcp-childanxiety-ai-mcp-security.html) | [A](mcp-childanxiety-ai-mcp-security.html#claim) | `clear` | 6 | 6 blockers | 2026-11-16 |
 | [Psychiatry for Children](mcp-childpsychiatry-ai-mcp-security.html) | [A](mcp-childpsychiatry-ai-mcp-security.html#claim) | `clear` | 6 | 6 blockers | 2026-11-16 |
 | [citepath](mcp-citepath-ai-mcp-security.html) | [A](mcp-citepath-ai-mcp-security.html#claim) | `clear` | 3 | 6 blockers | 2026-11-23 |
-| [DeepWiki](mcp-deepwiki-mcp-security.html) | [A](mcp-deepwiki-mcp-security.html#claim) | `clear` | 3 | 6 blockers | 2026-11-23 |
+| [DeepWiki](mcp-deepwiki-mcp-security.html) | [A](mcp-deepwiki-mcp-security.html#claim) | `clear` | 3 | 6 blockers | 2026-11-30 |
 | [Inside Ads](mcp-inside-ad-mcp-security.html) | [A](mcp-inside-ad-mcp-security.html#claim) | `clear` | 3 | 6 blockers | 2026-11-23 |
 | [Projectory](mcp-projectory-ae-mcp-security.html) | [A](mcp-projectory-ae-mcp-security.html#claim) | `clear` | 6 | 6 blockers | 2026-11-23 |
 | [Celestio](mcp-celestio-ai-mcp-security.html) | [A](mcp-celestio-ai-mcp-security.html#claim) | `clear` | 7 | 7 blockers | 2026-11-23 |
@@ -177,8 +177,8 @@ Last generated 2026-11-23.
 | [Arclan MCP Registry](mcp-arclan-ai-mcp-security.html) | [A](mcp-arclan-ai-mcp-security.html#claim) | `clear` | 6 | 12 blockers | 2026-11-23 |
 | [auteng.ai](mcp-auteng-ai-mcp-security.html) | [A](mcp-auteng-ai-mcp-security.html#claim) | `clear` | 6 | 12 blockers | 2026-11-23 |
 | [bidclub.ai](mcp-bidclub-ai-mcp-security.html) | [A](mcp-bidclub-ai-mcp-security.html#claim) | `clear` | 6 | 12 blockers | 2026-11-23 |
-| [Third Hemisphere AI Authority Index](mcp-thirdhemisphere-agency-mcp-security.html) | [A](mcp-thirdhemisphere-agency-mcp-security.html#claim) | `clear` | 12 | 12 blockers | 2026-11-23 |
 | [AnyShare by Anysoft](mcp-share-anysoft-ai-mcp-security.html) | [A](mcp-share-anysoft-ai-mcp-security.html#claim) | `clear` | 12 | 12 blockers | 2026-11-23 |
+| [Third Hemisphere AI Authority Index](mcp-thirdhemisphere-agency-mcp-security.html) | [A](mcp-thirdhemisphere-agency-mcp-security.html#claim) | `clear` | 12 | 12 blockers | 2026-11-23 |
 | [asms](mcp-asms-ai-mcp-security.html) | [A](mcp-asms-ai-mcp-security.html#claim) | `clear` | 14 | 14 blockers | 2026-11-23 |
 | [Auralogs](mcp-auralogs-ai-mcp-security.html) | [A](mcp-auralogs-ai-mcp-security.html#claim) | `clear` | 7 | 14 blockers | 2026-11-23 |
 | [Bring Your AI](mcp-bringyour-ai-mcp-security.html) | [A](mcp-bringyour-ai-mcp-security.html#claim) | `clear` | 7 | 14 blockers | 2026-11-23 |
