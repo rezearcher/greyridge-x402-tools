@@ -1,8 +1,19 @@
 {
-"updated": "2026-11-23",
+"updated": "2026-11-30",
 "hub": "mcp-server-scorecards.html",
 "count": 206,
 "leaderboard": [
+{
+"name": "48.brainy.ae",
+"slug": "48-brainy-ae",
+"url": "https://48.brainy.ae/mcp",
+"grade": "A",
+"verdict": "clear",
+"risk_score": 0,
+"blocker_count": 0,
+"ready": true,
+"scanned": "2026-11-23"
+},
 {
 "name": "A2UI Atomic Catalog docs",
 "slug": "a2uicatalog-ai",
@@ -18,6 +29,28 @@
 "name": "Achromat Machine Operational Memory",
 "slug": "achromat-ai",
 "url": "https://achromat.ai/mcp",
+"grade": "A",
+"verdict": "clear",
+"risk_score": 0,
+"blocker_count": 0,
+"ready": true,
+"scanned": "2026-11-23"
+},
+{
+"name": "aChurch.ai",
+"slug": "achurch-ai",
+"url": "https://achurch.ai/mcp",
+"grade": "A",
+"verdict": "clear",
+"risk_score": 0,
+"blocker_count": 0,
+"ready": true,
+"scanned": "2026-11-23"
+},
+{
+"name": "Acubic",
+"slug": "acubic-ai",
+"url": "https://mcp.acubic.ai/mcp",
 "grade": "A",
 "verdict": "clear",
 "risk_score": 0,
@@ -62,6 +95,17 @@
 "name": "Agentgates Compute",
 "slug": "agentgates-ai",
 "url": "https://mcp.agentgates.ai/compute",
+"grade": "A",
+"verdict": "clear",
+"risk_score": 0,
+"blocker_count": 0,
+"ready": true,
+"scanned": "2026-11-23"
+},
+{
+"name": "agenticcart.ai",
+"slug": "agenticcart-ai",
+"url": "https://agenticcart.ai/mcp",
 "grade": "A",
 "verdict": "clear",
 "risk_score": 0,
@@ -169,6 +213,17 @@
 "scanned": "2026-11-23"
 },
 {
+"name": "Almost Impossible",
+"slug": "almostimpossible-agency",
+"url": "https://www.almostimpossible.agency/mcp",
+"grade": "A",
+"verdict": "clear",
+"risk_score": 0,
+"blocker_count": 0,
+"ready": true,
+"scanned": "2026-11-23"
+},
+{
 "name": "Alpha Bazaar Arena",
 "slug": "alphabazaar-ai",
 "url": "https://api.alphabazaar.ai/mcp",
@@ -216,61 +271,6 @@
 "name": "Annsa",
 "slug": "annsa-ai",
 "url": "https://app.annsa.ai/mcp",
-"grade": "A",
-"verdict": "clear",
-"risk_score": 0,
-"blocker_count": 0,
-"ready": true,
-"scanned": "2026-11-23"
-},
-{
-"name": "APIR Agent Verification",
-"slug": "apir-ai",
-"url": "https://apir.ai/api/mcp",
-"grade": "A",
-"verdict": "clear",
-"risk_score": 0,
-"blocker_count": 0,
-"ready": true,
-"scanned": "2026-11-23"
-},
-{
-"name": "AppGoat",
-"slug": "appgoat-ai",
-"url": "https://api.appgoat.ai/mcp",
-"grade": "A",
-"verdict": "clear",
-"risk_score": 0,
-"blocker_count": 0,
-"ready": true,
-"scanned": "2026-11-23"
-},
-{
-"name": "app.aqta.ai",
-"slug": "aqta-ai",
-"url": "https://app.aqta.ai/api/mcp",
-"grade": "A",
-"verdict": "clear",
-"risk_score": 0,
-"blocker_count": 0,
-"ready": true,
-"scanned": "2026-11-23"
-},
-{
-"name": "Arabic Name Calligraphy",
-"slug": "arabickeyboard-ai",
-"url": "https://arabickeyboard.ai/mcp",
-"grade": "A",
-"verdict": "clear",
-"risk_score": 0,
-"blocker_count": 0,
-"ready": true,
-"scanned": "2026-11-23"
-},
-{
-"name": "Arcangel Trademark Search",
-"slug": "arcangel-ai",
-"url": "https://mcp.arcangel.ai/trademark",
 "grade": "A",
 "verdict": "clear",
 "risk_score": 0,
