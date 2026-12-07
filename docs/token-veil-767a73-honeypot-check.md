@@ -1,17 +1,17 @@
 ---
 title: "Is VEIL a honeypot? On-chain rug check for the Base token"
-description: "Independent on-chain honeypot / rug check for VEIL (VEIL Token) on Base (0x767a739d1a152639e9ea1d8c1bd55fdc5b217d7f), measured 2026-12-06: engine verdict GO, risk 10/100, $28k pool liquidity. Re-run it yourself in one keyless call."
+description: "Independent on-chain honeypot / rug check for VEIL (VEIL Token) on Base (0x767a739d1a152639e9ea1d8c1bd55fdc5b217d7f), measured 2026-12-07: engine verdict GO, risk 10/100, $21k pool liquidity. Re-run it yourself in one keyless call."
 ---
 # Is VEIL a honeypot? — on-chain rug check (Base)
 
 **Token:** `0x767a739d1a152639e9ea1d8c1bd55fdc5b217d7f`
-**Chain:** Base · **Measured:** 2026-12-06 · verdict `GO` · risk `10/100`
+**Chain:** Base · **Measured:** 2026-12-07 · verdict `GO` · risk `10/100`
 
 On the measured on-chain checks below, **VEIL passed** — our engine returned a GO.
 
-token passes safety checks; trade is 0.36% of pool liquidity.
+token passes safety checks; trade is 0.47% of pool liquidity.
 
-Deepest Uniswap v3 WETH pool held about **$28k** of liquidity when measured.
+Deepest Uniswap v3 WETH pool held about **$21k** of liquidity when measured.
 
 ## See the live verdict and size your exit
 
@@ -50,4 +50,4 @@ traps, **not financial advice**.
 - [Pre-trade safety gate for AI agents](pre-trade-safety-gate-ai-agents.html)
 
 Independent on-chain scan by [Grey Ridge Signals](https://github.com/rezearcher/greyridge-x402-tools).
-Measured on 2026-12-06; re-run the commands above for a current result. Questions: contact@greyridgesignals.ai
+Measured on 2026-12-07; re-run the commands above for a current result. Questions: contact@greyridgesignals.ai
