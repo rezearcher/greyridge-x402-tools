@@ -10,7 +10,7 @@ those tools would pass the Anthropic Claude Connector Directory review criteria.
 Every row is measured, dated and re-runnable by you in one keyless call; results are point-in-time
 (tool definitions drift) — each row shows the date it was last scanned.
 
-Last generated 2026-11-30.
+Last generated 2026-12-07.
 
 | Server | Grade | Injection | Tools | Claude Directory | Scanned |
 |---|:--:|---|:--:|---|---|
@@ -85,7 +85,7 @@ Last generated 2026-11-30.
 | [Events.Aero](mcp-events-aero-mcp-security.html) | [A](mcp-events-aero-mcp-security.html#claim) | `clear` | 5 | ready | 2026-11-23 |
 | [Spoon Scout - Food Contaminant Lookup](mcp-food-agentlookups-ai-mcp-security.html) | [A](mcp-food-agentlookups-ai-mcp-security.html#claim) | `clear` | 6 | ready | 2026-11-23 |
 | [Getlead](mcp-getle-ad-mcp-security.html) | [A](mcp-getle-ad-mcp-security.html#claim) | `clear` | 35 | ready | 2026-11-23 |
-| [Hugging Face](mcp-hugging-face-mcp-security.html) | [A](mcp-hugging-face-mcp-security.html#claim) | `clear` | 4 | ready | 2026-11-30 |
+| [Hugging Face](mcp-hugging-face-mcp-security.html) | [A](mcp-hugging-face-mcp-security.html#claim) | `clear` | 3 | ready | 2026-12-07 |
 | [Jason Lau Academy](mcp-jasonlau-academy-mcp-security.html) | [A](mcp-jasonlau-academy-mcp-security.html#claim) | `clear` | 6 | ready | 2026-11-23 |
 | [JustIdea Agency](mcp-justidea-agency-mcp-security.html) | [A](mcp-justidea-agency-mcp-security.html#claim) | `clear` | 8 | ready | 2026-11-23 |
 | [GroundRules - US Law Text](mcp-law-agentlookups-ai-mcp-security.html) | [A](mcp-law-agentlookups-ai-mcp-security.html#claim) | `clear` | 4 | ready | 2026-11-23 |
@@ -99,7 +99,7 @@ Last generated 2026-11-30.
 | [supershopping-mcp.atdev.ai](mcp-supershopping-mcp-atdev-ai-mcp-security.html) | [A](mcp-supershopping-mcp-atdev-ai-mcp-security.html#claim) | `clear` | 8 | ready | 2026-11-23 |
 | [tandem.ac](mcp-tandem-ac-mcp-security.html) | [A](mcp-tandem-ac-mcp-security.html#claim) | `clear` | 13 | ready | 2026-11-23 |
 | [Vera](mcp-vera-waggle-ae-mcp-security.html) | [A](mcp-vera-waggle-ae-mcp-security.html#claim) | `clear` | 16 | ready | 2026-11-23 |
-| [Wolfram Alpha](mcp-wolfram-alpha-mcp-security.html) | [A](mcp-wolfram-alpha-mcp-security.html#claim) | `clear` | 3 | ready | 2026-11-30 |
+| [Wolfram Alpha](mcp-wolfram-alpha-mcp-security.html) | [A](mcp-wolfram-alpha-mcp-security.html#claim) | `clear` | 3 | ready | 2026-12-07 |
 | [zoll.agency](mcp-zoll-agency-mcp-security.html) | [A](mcp-zoll-agency-mcp-security.html#claim) | `clear` | 8 | ready | 2026-11-23 |
 | [GreenLight - Plug-in Solar Law Registry](mcp-solar-agentlookups-ai-mcp-security.html) | [A](mcp-solar-agentlookups-ai-mcp-security.html#claim) | `clear` | 2 | ready | 2026-10-24 |
 | [advisorsai.ai](mcp-advisorsai-ai-mcp-security.html) | [A](mcp-advisorsai-ai-mcp-security.html#claim) | `clear` | 1 | 1 blocker | 2026-11-23 |
@@ -148,7 +148,7 @@ Last generated 2026-11-30.
 | [Anxiety in Children](mcp-childanxiety-ai-mcp-security.html) | [A](mcp-childanxiety-ai-mcp-security.html#claim) | `clear` | 6 | 6 blockers | 2026-11-16 |
 | [Psychiatry for Children](mcp-childpsychiatry-ai-mcp-security.html) | [A](mcp-childpsychiatry-ai-mcp-security.html#claim) | `clear` | 6 | 6 blockers | 2026-11-16 |
 | [citepath](mcp-citepath-ai-mcp-security.html) | [A](mcp-citepath-ai-mcp-security.html#claim) | `clear` | 3 | 6 blockers | 2026-11-23 |
-| [DeepWiki](mcp-deepwiki-mcp-security.html) | [A](mcp-deepwiki-mcp-security.html#claim) | `clear` | 3 | 6 blockers | 2026-11-30 |
+| [DeepWiki](mcp-deepwiki-mcp-security.html) | [A](mcp-deepwiki-mcp-security.html#claim) | `clear` | 3 | 6 blockers | 2026-12-07 |
 | [Inside Ads](mcp-inside-ad-mcp-security.html) | [A](mcp-inside-ad-mcp-security.html#claim) | `clear` | 3 | 6 blockers | 2026-11-23 |
 | [Projectory](mcp-projectory-ae-mcp-security.html) | [A](mcp-projectory-ae-mcp-security.html#claim) | `clear` | 6 | 6 blockers | 2026-11-23 |
 | [Celestio](mcp-celestio-ai-mcp-security.html) | [A](mcp-celestio-ai-mcp-security.html#claim) | `clear` | 7 | 7 blockers | 2026-11-23 |
