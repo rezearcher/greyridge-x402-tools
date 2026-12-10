@@ -1,17 +1,17 @@
 ---
 title: "Is NVDAc a honeypot? On-chain rug check for the Base token"
-description: "Independent on-chain honeypot / rug check for NVDAc (NVIDIA Corporation) on Base (0xb20000000000000000000078ee7ce2fe4908108c), measured 2026-12-08: engine verdict HOLD, risk 10/100, $85k pool liquidity. Re-run it yourself in one keyless call."
+description: "Independent on-chain honeypot / rug check for NVDAc (NVIDIA Corporation) on Base (0xb20000000000000000000078ee7ce2fe4908108c), measured 2026-12-10: engine verdict HOLD, risk 10/100, $91k pool liquidity. Re-run it yourself in one keyless call."
 ---
 # Is NVDAc a honeypot? — on-chain rug check (Base)
 
 **Token:** `0xb20000000000000000000078ee7ce2fe4908108c`
-**Chain:** Base · **Measured:** 2026-12-08 · verdict `HOLD` · risk `10/100`
+**Chain:** Base · **Measured:** 2026-12-10 · verdict `HOLD` · risk `10/100`
 
 Our engine returned **HOLD** for NVDAc — at least one measured signal warrants caution before you buy.
 
 sellability unverified — the transfer simulation could not run, so the token's exit is unproven; not safe to auto-buy.
 
-Deepest Uniswap v3 WETH pool held about **$85k** of liquidity when measured.
+Deepest Uniswap v3 WETH pool held about **$91k** of liquidity when measured.
 
 ## See the live verdict and size your exit
 
@@ -50,4 +50,4 @@ traps, **not financial advice**.
 - [Pre-trade safety gate for AI agents](pre-trade-safety-gate-ai-agents.html)
 
 Independent on-chain scan by [Grey Ridge Signals](https://github.com/rezearcher/greyridge-x402-tools).
-Measured on 2026-12-08; re-run the commands above for a current result. Questions: contact@greyridgesignals.ai
+Measured on 2026-12-10; re-run the commands above for a current result. Questions: contact@greyridgesignals.ai
