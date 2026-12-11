@@ -1,15 +1,15 @@
 ---
 title: "Is WETH a honeypot? On-chain rug check for the Base token"
-description: "Independent on-chain honeypot / rug check for WETH (Wrapped Ether) on Base (0x4200000000000000000000000000000000000006), measured 2026-12-10: engine verdict HOLD, risk 0/100, $34.77M pool liquidity. Re-run it yourself in one keyless call."
+description: "Independent on-chain honeypot / rug check for WETH (Wrapped Ether) on Base (0x4200000000000000000000000000000000000006), measured 2026-12-11: engine verdict GO, risk 0/100, $30.94M pool liquidity. Re-run it yourself in one keyless call."
 ---
 # Is WETH a honeypot? — on-chain rug check (Base)
 
 **Token:** `0x4200000000000000000000000000000000000006`
-**Chain:** Base · **Measured:** 2026-12-10 · verdict `HOLD` · risk `0/100`
+**Chain:** Base · **Measured:** 2026-12-11 · verdict `GO` · risk `0/100`
 
-Our engine returned **HOLD** for WETH — at least one measured signal warrants caution before you buy.
+On the measured on-chain checks below, **WETH passed** — our engine returned a GO.
 
-pool liquidity could not be measured (RPC providers failed or rate-limited the lookup; transient, retry shortly) — this is a failed lookup, not a measured low value; not safe to auto-trade until depth.
+token passes safety checks; trade is 0.00% of pool liquidity.
 
 ### Red / caution flags measured
 
@@ -21,8 +21,9 @@ pool liquidity could not be measured (RPC providers failed or rate-limited the l
 - owner cannot mint new supply
 - transfers cannot be paused
 - no blacklist function found
+- 0% measured transfer fee
 
-Deepest Uniswap v3 WETH pool held about **$34.77M** of liquidity when measured.
+Deepest Uniswap v3 WETH pool held about **$30.94M** of liquidity when measured.
 
 ## See the live verdict and size your exit
 
@@ -61,4 +62,4 @@ traps, **not financial advice**.
 - [Pre-trade safety gate for AI agents](pre-trade-safety-gate-ai-agents.html)
 
 Independent on-chain scan by [Grey Ridge Signals](https://github.com/rezearcher/greyridge-x402-tools).
-Measured on 2026-12-10; re-run the commands above for a current result. Questions: contact@greyridgesignals.ai
+Measured on 2026-12-11; re-run the commands above for a current result. Questions: contact@greyridgesignals.ai
