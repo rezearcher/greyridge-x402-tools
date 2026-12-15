@@ -1,17 +1,17 @@
 ---
 title: "Is KTA a honeypot? On-chain rug check for the Base token"
-description: "Independent on-chain honeypot / rug check for KTA (Keeta) on Base (0xc0634090f2fe6c6d75e61be2b949464abb498973), measured 2026-11-09: engine verdict GO, risk 20/100, $7k pool liquidity. Re-run it yourself in one keyless call."
+description: "Independent on-chain honeypot / rug check for KTA (Keeta) on Base (0xc0634090f2fe6c6d75e61be2b949464abb498973), measured 2026-12-15: engine verdict GO, risk 20/100, $8k pool liquidity. Re-run it yourself in one keyless call."
 ---
 # Is KTA a honeypot? — on-chain rug check (Base)
 
 **Token:** `0xc0634090f2fe6c6d75e61be2b949464abb498973`
-**Chain:** Base · **Measured:** 2026-11-09 · verdict `GO` · risk `20/100`
+**Chain:** Base · **Measured:** 2026-12-15 · verdict `GO` · risk `20/100`
 
 On the measured on-chain checks below, **KTA passed** — our engine returned a GO.
 
-very thin WETH-pool liquidity (~$6,564).
+very thin WETH-pool liquidity (~$7,755).
 
-Deepest Uniswap v3 WETH pool held about **$7k** of liquidity when measured.
+Deepest Uniswap v3 WETH pool held about **$8k** of liquidity when measured.
 
 ## See the live verdict and size your exit
 
@@ -50,4 +50,4 @@ traps, **not financial advice**.
 - [Pre-trade safety gate for AI agents](pre-trade-safety-gate-ai-agents.html)
 
 Independent on-chain scan by [Grey Ridge Signals](https://github.com/rezearcher/greyridge-x402-tools).
-Measured on 2026-11-09; re-run the commands above for a current result. Questions: contact@greyridgesignals.ai
+Measured on 2026-12-15; re-run the commands above for a current result. Questions: contact@greyridgesignals.ai
